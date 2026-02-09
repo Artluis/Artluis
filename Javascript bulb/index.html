@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Light Bulb</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="on.png" />
+  </head>
+  <body>
+    <div>
+      <img id="mybulb" src="off.png" /><br>
+
+      <button
+        onclick="document.getElementById('mybulb').src='onn.png'"
+        id="btn1"
+      >
+        On
+      </button>
+      <button
+        onclick="document.getElementById('mybulb').src='off.png'"
+        id="btn2"
+      >
+        Off
+      </button>
+    </div>
+  </body>
+</html>
